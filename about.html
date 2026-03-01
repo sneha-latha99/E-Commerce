@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - E-Shop</title>
+<link href="style.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/validation.js" defer></script>
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+.navbar { box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.cart-badge { position: absolute; top: -5px; right: -5px; }
+.about-image { width: 100%; height: 400px; object-fit: cover; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+.feature-box { text-align: center; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); transition: transform 0.3s; height: 100%; }
+.feature-box:hover { transform: translateY(-5px); box-shadow: 0 5px 20px rgba(0,0,0,0.15); }
+.feature-box i { font-size: 3rem; color: #007bff; margin-bottom: 20px; }
+.testimonial-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center; height: 100%; }
+.testimonial-card img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; }
+.testimonial-card .rating { color: #ffc107; margin: 15px 0; }
+footer { background: #343a40; color: white; padding: 30px 0; margin-top: 50px; }
+#scrollTop { position: fixed; bottom: 20px; right: 20px; width: 50px; height: 50px; border-radius: 50%; background: #007bff; color: white; border: none; display: none; }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+<div class="container">
+<a class="navbar-brand" href="index.html">
+<img src="https://via.placeholder.com/150x50/007bff/ffffff?text=E-Shop" alt="E-Shop Logo" height="40">
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+<li class="nav-item"><a class="nav-link" href="category.html">Categories</a></li>
+<li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+<li class="nav-item position-relative">
+<a class="nav-link" href="cart.html">
+<i class="fas fa-shopping-cart"></i>
+<span class="badge bg-primary cart-badge">0</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="container py-5 mt-5">
+<div class="row mb-5">
+<div class="col-md-6">
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800" alt="Our Team" class="about-image">
+</div>
+<div class="col-md-6">
+<h2 class="mb-4">About E-Shop</h2>
+<p class="lead">Your trusted online shopping destination since 2020</p>
+<p>E-Shop was founded with a simple mission: to provide high-quality products at affordable prices with exceptional customer service. We believe that shopping online should be easy, secure, and enjoyable.</p>
+<p>Our team works tirelessly to curate the best products from around the world, ensuring that every item meets our strict quality standards. From electronics to fashion, home goods to books, we have something for everyone.</p>
+<p>We're proud to serve thousands of happy customers and look forward to serving you!</p>
+</div>
+</div>
+<h2 class="text-center mb-5">Why Choose Us</h2>
+<div class="row mb-5">
+<div class="col-md-4 mb-4">
+<div class="feature-box">
+<i class="fas fa-truck"></i>
+<h4>Free Shipping</h4>
+<p class="text-muted">Free shipping on all orders over $50</p>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="feature-box">
+<i class="fas fa-undo"></i>
+<h4>Easy Returns</h4>
+<p class="text-muted">30-day hassle-free return policy</p>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="feature-box">
+<i class="fas fa-lock"></i>
+<h4>Secure Payment</h4>
+<p class="text-muted">100% secure transactions guaranteed</p>
+</div>
+</div>
+</div>
+<h2 class="text-center mb-5">What Our Customers Say</h2>
+<div class="row">
+<div class="col-md-4 mb-4">
+<div class="testimonial-card">
+<img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer">
+<h5>Sarah Johnson</h5>
+<p class="text-muted">Verified Buyer</p>
+<div class="rating">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<p>"Amazing quality products and super fast delivery! Will definitely shop again."</p>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="testimonial-card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+<h5>Michael Chen</h5>
+<p class="text-muted">Verified Buyer</p>
+<div class="rating">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+</div>
+<p>"Great customer service! They helped me with my return quickly and efficiently."</p>
+</div>
+</div>
+<div class="col-md-4 mb-4">
+<div class="testimonial-card">
+<img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer">
+<h5>Emily Rodriguez</h5>
+<p class="text-muted">Verified Buyer</p>
+<div class="rating">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<p>"Best online shopping experience! The product quality exceeded my expectations."</p>
+</div>
+</div>
+</div>
+</div>
+<footer>
+<div class="container text-center">
+<p>&copy; 2024 E-Shop. All rights reserved.</p>
+</div>
+</footer>
+<button id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+$(document).ready(function() {
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+let total = cart.reduce((sum, item) => sum + (item.quantity || 1), 0);
+$('.cart-badge').text(total);
+$(window).scroll(function() {
+if ($(this).scrollTop() > 300) $('#scrollTop').fadeIn();
+else $('#scrollTop').fadeOut();
+});
+$('#scrollTop').click(function() {
+$('html, body').animate({scrollTop: 0}, 500);
+});
+});
+</script>
+</body>
+</html>

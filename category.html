@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Categories - E-Shop</title>
+<link href="style.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/validation.js" defer></script>
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; }
+.navbar { box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.cart-badge { position: absolute; top: -5px; right: -5px; }
+.category-card { position: relative; overflow: hidden; border-radius: 15px; margin-bottom: 30px; cursor: pointer; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: 300px; }
+.category-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+.category-card:hover img { transform: scale(1.1); }
+.category-overlay { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white; padding: 30px; }
+.category-title { font-size: 2rem; font-weight: bold; }
+.category-count { font-size: 1rem; opacity: 0.9; }
+footer { background: #343a40; color: white; padding: 30px 0; margin-top: 50px; }
+#scrollTop { position: fixed; bottom: 20px; right: 20px; width: 50px; height: 50px; border-radius: 50%; background: #007bff; color: white; border: none; display: none; }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+<div class="container">
+<a class="navbar-brand" href="index.html">
+<img src="https://via.placeholder.com/150x50/007bff/ffffff?text=E-Shop" alt="E-Shop Logo" height="40">
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+<li class="nav-item"><a class="nav-link active" href="category.html">Categories</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+<li class="nav-item position-relative">
+<a class="nav-link" href="cart.html">
+<i class="fas fa-shopping-cart"></i>
+<span class="badge bg-primary cart-badge">0</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="container py-5 mt-5">
+<h1 class="text-center mb-5" style="font-weight: bold; color: #333;">Shop by Category</h1>
+<div class="row">
+<div class="col-md-6">
+<a href="products.html?category=electronics" class="text-decoration-none">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=800" alt="Electronics">
+<div class="category-overlay">
+<h2 class="category-title">Electronics</h2>
+<p class="category-count">245 Products</p>
+<span class="btn btn-light btn-sm">Shop Now →</span>
+</div>
+</div>
+</a>
+</div>
+<div class="col-md-6">
+<a href="products.html?category=fashion" class="text-decoration-none">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=800" alt="Fashion">
+<div class="category-overlay">
+<h2 class="category-title">Fashion</h2>
+<p class="category-count">567 Products</p>
+<span class="btn btn-light btn-sm">Shop Now →</span>
+</div>
+</div>
+</a>
+</div>
+</div>
+<div class="row mt-4">
+<div class="col-md-6">
+<a href="products.html?category=home" class="text-decoration-none">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800" alt="Home & Living">
+<div class="category-overlay">
+<h2 class="category-title">Home & Living</h2>
+<p class="category-count">189 Products</p>
+<span class="btn btn-light btn-sm">Shop Now →</span>
+</div>
+</div>
+</a>
+</div>
+<div class="col-md-6">
+<a href="products.html?category=books" class="text-decoration-none">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=800" alt="Books">
+<div class="category-overlay">
+<h2 class="category-title">Books</h2>
+<p class="category-count">432 Products</p>
+<span class="btn btn-light btn-sm">Shop Now →</span>
+</div>
+</div>
+</a>
+</div>
+</div>
+<div class="row mt-4">
+<div class="col-md-4">
+<a href="products.html?category=sports" class="text-decoration-none">
+<div class="category-card" style="height: 250px;">
+<img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600" alt="Sports">
+<div class="category-overlay">
+<h3 class="category-title">Sports</h3>
+<p class="category-count">156 Products</p>
+</div>
+</div>
+</a>
+</div>
+<div class="col-md-4">
+<a href="products.html?category=beauty" class="text-decoration-none">
+<div class="category-card" style="height: 250px;">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" alt="Beauty">
+<div class="category-overlay">
+<h3 class="category-title">Beauty</h3>
+<p class="category-count">198 Products</p>
+</div>
+</div>
+</a>
+</div>
+<div class="col-md-4">
+<a href="products.html?category=toys" class="text-decoration-none">
+<div class="category-card" style="height: 250px;">
+<img src="https://images.unsplash.com/photo-1558060370-d644821cb9df?w=600" alt="Toys">
+<div class="category-overlay">
+<h3 class="category-title">Toys & Games</h3>
+<p class="category-count">278 Products</p>
+</div>
+</div>
+</a>
+</div>
+</div>
+</div>
+<footer>
+<div class="container text-center">
+<p>&copy; 2024 E-Shop. All rights reserved.</p>
+</div>
+</footer>
+<button id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+$(document).ready(function() {
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+let total = cart.reduce((sum, item) => sum + (item.quantity || 1), 0);
+$('.cart-badge').text(total);
+$(window).scroll(function() {
+if ($(this).scrollTop() > 300) $('#scrollTop').fadeIn();
+else $('#scrollTop').fadeOut();
+});
+$('#scrollTop').click(function() {
+$('html, body').animate({scrollTop: 0}, 500);
+});
+});
+</script>
+</body>
+</html>

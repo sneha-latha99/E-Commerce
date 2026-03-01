@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Shop - Home</title>
+<link href="style.css" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/validation.js" defer></script>
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.category-card { position: relative; overflow: hidden; border-radius: 10px; margin-bottom: 20px; cursor: pointer; transition: transform 0.3s; }
+.category-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+.category-card img { width: 100%; height: 250px; object-fit: cover; transition: transform 0.5s; }
+.category-card:hover img { transform: scale(1.1); }
+.category-overlay { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, #000, transparent); color: white; padding: 20px; }
+.product-card { border: none; box-shadow: 0 2px 10px rgba(0,0,0,0.1); transition: transform 0.3s; margin-bottom: 20px; }
+.product-card:hover { transform: translateY(-5px); box-shadow: 0 5px 20px rgba(0,0,0,0.15); }
+.product-card img { width: 100%; height: 200px; object-fit: contain; padding: 10px; }
+.btn-view { background: #007bff; color: white; padding: 8px 20px; border-radius: 5px; text-decoration: none; display: inline-block; }
+.btn-view:hover { background: #0056b3; color: white; }
+footer { background: #333; color: white; padding: 20px 0; margin-top: 50px; }
+</style>
+</head>
+<body>
+<div class="container py-4">
+<h1 class="text-center mb-5" style="color: #333; font-weight: bold;">Shop by Category</h1>
+<div class="row">
+<div class="col-md-3">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=600&h=400&fit=crop" alt="Electronics">
+<div class="category-overlay">
+<h3>Electronics</h3>
+<a href="products.html?category=electronics" class="btn btn-light btn-sm">View</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=400&fit=crop" alt="Fashion">
+<div class="category-overlay">
+<h3>Fashion</h3>
+<a href="products.html?category=fashion" class="btn btn-light btn-sm">View</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=600&h=400&fit=crop" alt="Home">
+<div class="category-overlay">
+<h3>Home</h3>
+<a href="products.html?category=home" class="btn btn-light btn-sm">View</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600&h=400&fit=crop" alt="Books">
+<div class="category-overlay">
+<h3>Books</h3>
+<a href="products.html?category=books" class="btn btn-light btn-sm">View</a>
+</div>
+</div>
+</div>
+</div>
+<h1 class="text-center my-5" style="color: #333; font-weight: bold;">Latest Products</h1>
+<div class="row">
+<div class="col-md-3">
+<div class="card product-card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=400&fit=crop" class="card-img-top" alt="Smartphone">
+<div class="card-body text-center">
+<h5 class="card-title">Smartphone X</h5>
+<p class="card-text text-primary fw-bold fs-4">$99.99</p>
+<a href="product-detail.html?id=1" class="btn-view">View</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card product-card">
+<img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=400&h=400&fit=crop" class="card-img-top" alt="Laptop">
+<div class="card-body text-center">
+<h5 class="card-title">Laptop Pro</h5>
+<p class="card-text text-primary fw-bold fs-4">$149.99</p>
+<a href="product-detail.html?id=2" class="btn-view">View</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card product-card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop" class="card-img-top" alt="Headphones">
+<div class="card-body text-center">
+<h5 class="card-title">Headphones</h5>
+<p class="card-text text-primary fw-bold fs-4">$199.99</p>
+<a href="product-detail.html?id=3" class="btn-view">View</a>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card product-card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop" class="card-img-top" alt="Watch">
+<div class="card-body text-center">
+<h5 class="card-title">Smart Watch</h5>
+<p class="card-text text-primary fw-bold fs-4">$249.99</p>
+<a href="product-detail.html?id=4" class="btn-view">View</a>
+</div>
+</div>
+</div>
+</div>
+<footer class="text-center">
+<div class="container">
+<p>&copy; 2024 E-Shop. All rights reserved.</p>
+</div>
+</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
